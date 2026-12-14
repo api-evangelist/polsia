@@ -88,6 +88,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://polsia.com/)
 - [Documentation](https://help.polsia.com/)
+- [Support](https://polsia.com/support)
 - [Blog](https://polsia.com/blog)
 - [Terms of service](https://polsia.com/terms)
 - [Privacy policy](https://polsia.com/privacy)
